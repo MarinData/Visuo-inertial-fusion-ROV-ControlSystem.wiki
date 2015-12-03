@@ -28,7 +28,9 @@ In the IMU there is a Magnetometer, Accelerometer & Gyroscope
 - This is bad for "SLOW changes"
 
 ## Complementary filter
-- 2 sensors & 1 filter
+- 2 sensors & 1 filter   
+Good example:
+- https://www.youtube.com/watch?v=qmd6CVrlHOM&index=38&list=PLR3c0t83cVzS4MJwSeLSr46slVCcDfc52
 
 ### Gyroscope --> filter out the "SLOW changes"
 - To read "changing" angles
