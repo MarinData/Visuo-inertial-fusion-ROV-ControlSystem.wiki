@@ -12,12 +12,15 @@ We want to gather data from IMU as it moves. And we wish to compare this data wi
 The images should be taken 0.5 hertz(1/s).   
 If there is time we also want to try to take images at the same rate as the IMU gets updated. So that we have data that can be used to "Prove" that it works. Even tho the image processing will take maybe 0.5hertz. 
 
-### Forward
+### Forward   
 - move slowly over the checkerboard 
-### Sideways
-- move slowly over the checkerboard 
-### Rotate around it 
-- Try to stear the ROV in a 360 degrees around the checkerboard.
+
+### Sideways   
+- move slowly over the checkerboard
+ 
+### Rotate around it    
+- Try to steer the ROV in a 360 degrees around the checkerboard.
+
 ***
 ## Cameras
 
