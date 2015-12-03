@@ -1,3 +1,6 @@
+Good intro to concept:
+- https://www.youtube.com/watch?v=6iSl4WL1PkI&list=PLR3c0t83cVzS4MJwSeLSr46slVCcDfc52&index=37
+
 #IMU
 In the IMU there is a Magnetometer, Accelerometer & Gyroscope
 
