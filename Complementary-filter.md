@@ -12,7 +12,9 @@ In the IMU there is a Magnetometer, Accelerometer & Gyroscope
 * Inclinometer
 * Small angle (sin(theta)) approximations
 
-### Why not use Accelorometer to approximate angle?
+### Why not use Accelerometer to approximate angle?
+- Can't tell diference between short-term translational accelerations VS stationary "angle" values.
+- This is bad for "FAST changes"
 
 ## Gyroscope
 * Measures speed of rotation --> time derivative of the rotation theta
@@ -23,3 +25,13 @@ In the IMU there is a Magnetometer, Accelerometer & Gyroscope
 ### Why not use Gyroscope to approximate angle?
 - Gyroscopes drift from bad inertial conditions
 - Error adds up ---> Noise from system constantly Integrates into angle reading 
+- This is bad for "SLOW changes"
+
+## Complementary filter
+- 2 sensors & 1 filter
+
+### Gyroscope --> filter out the "SLOW changes"
+- To read "changing" angles
+
+### Accelerometer --> filter out the "Fast changes"
+- to read "static" angles
