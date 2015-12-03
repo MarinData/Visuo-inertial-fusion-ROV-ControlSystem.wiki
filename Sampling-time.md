@@ -1,3 +1,5 @@
+This wiki is to keep the frequency times of ROV minerva sensor acquisition and calculation easily visible at on place.
+
 ## From sensors
 
 ### Images
