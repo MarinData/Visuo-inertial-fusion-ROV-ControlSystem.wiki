@@ -34,6 +34,8 @@ Good example:
 
 ### Gyroscope --> filter out the "SLOW changes"
 - To read "changing" angles
+- Use a LOW-PASS filter
 
 ### Accelerometer --> filter out the "Fast changes"
 - to read "static" angles
+- Use a HIGH-PASS filter
