@@ -48,8 +48,8 @@ Then we have the la'placian
 
 ### Laplacian mask --> to get a f_x, f_y, f_t
 
-* take the average of the 4 neighbors --> neighbor*(1/4)
+* take the average of the 4 neighbors --> neighbor*(1/4)   
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/laPlacianMask.png)
-* Add the responses
+* Add the responses    
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/laplacianResponse.png)
 
