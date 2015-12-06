@@ -35,8 +35,15 @@ Then we have the la'placian
 
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/laplacian.png)
 
-We make it discrete 
+We make it discrete    
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/discreteLaplacian.png)
+* u_av the pixel up + down + left + right then divide this by 1/4   
+
+Then solve the equations using variational calculus
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/cec59f638e88ad575677a8f242cff6614ee6441e/wiki_images/solveLaplacianMask.png)   
+
+The variables P and D  
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/cec59f638e88ad575677a8f242cff6614ee6441e/wiki_images/P_D_values_discreteLaplacian.png) 
 
 
 ### Laplacian mask --> to get a f_x, f_y, f_t
