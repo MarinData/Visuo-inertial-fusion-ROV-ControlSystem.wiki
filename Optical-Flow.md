@@ -1,2 +1,20 @@
 ### Optical flow
 - a good introduction:  https://www.youtube.com/watch?v=5VyLAH8BhF8
+
+### Equation for optical flow
+
+f(x,y,t) = f(x+dx,y+dy,t+dt)
+
+Tayolor series gives
+
+f(x,y,t) = f(x,y,t) + (df/dx)*dx + (df/dy)*dy + (df/dt)*dt
+
+Setting f(x,y,t) = 0 gives
+
+f_x*dx + f_y*dy + f_t*dt = 0
+
+dividing everything by dt gives:   
+
+f_x*u + f_y*v + f_t = 0 
+
+v = -(f_x/f_y)*u -(f_t/f_y)
