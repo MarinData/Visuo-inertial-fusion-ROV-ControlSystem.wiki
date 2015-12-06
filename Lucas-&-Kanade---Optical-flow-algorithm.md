@@ -15,9 +15,9 @@ sinse A is 2x9 matrix, we can't take the inverse to get u. But we can use the ps
 Minimizing the errors    
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/leasSqueresFit.png)
 
-Solving
+Solving    
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/solvingLeassquere1.png)    
-Then 
+The f_x is multiplied in the parenthesis and rearranged    
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/solvingLeassquere2.png)
 
 ###
