@@ -27,4 +27,6 @@ From the graph
 * d = normal flow --> d = f_t/(sqrt(f_x^2 +f_y^2))
 * p = parallel flow
 
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/brightness%26smothnes.png)
 
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/brightnes_smothnes_eq_zero.png)
