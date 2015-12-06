@@ -2,6 +2,9 @@
 ### Homography
 A mapping between two images of a planer scene P.
 
+Use openCV libary and this method:    
+- http://docs.opencv.org/2.4/doc/tutorials/features2d/feature_homography/feature_homography.html#feature-homography
+
 ### Corkes Sequence
 * Image patch tracking 
 
