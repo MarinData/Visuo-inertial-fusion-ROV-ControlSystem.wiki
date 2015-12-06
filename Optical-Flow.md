@@ -1,7 +1,8 @@
 ### Optical flow
 - a good introduction:  https://www.youtube.com/watch?v=5VyLAH8BhF8
 
-### Equation for optical flow
+### Equation for optical flow --> by Horn&Shnuk 
+* In matlab: opticalFlowHS()
 
 f(x,y,t) = f(x+dx,y+dy,t+dt)
 
