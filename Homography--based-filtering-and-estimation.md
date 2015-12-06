@@ -24,3 +24,6 @@ We allready have information from other sensors:
 - Call "findHomography" to find how the points in image A moved to image B
 - Call "perspectiveTransform" to move points based on the homography
 - Call "solvePnPRansac" to find the rotation matrix and translation vector
+
+### Factors to think about
+-  frame rate can effect the between images.(maybe find a relationship between "IMU speed" and frame rate) 
