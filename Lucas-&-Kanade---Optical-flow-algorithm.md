@@ -23,7 +23,6 @@ It can be written as
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/ExpresioSolveLeastsquere.png)
 The left hans side of expression is now a 2x2 matrix, and we cna invert it to get U and V alone. 
 Then inversion:   
-![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/2by2InversionLeassquere.png)
-
-
-###
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/2by2InversionLeassquere.png)   
+The inversion looks like this written out    
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/2by2WrittenOut.png )
