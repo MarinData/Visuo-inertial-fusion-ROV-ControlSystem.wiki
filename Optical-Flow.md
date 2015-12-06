@@ -34,3 +34,14 @@ From the graph
 Then we have the la'placian
 
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/laplacian.png)
+
+
+Derivative masks(Roberts) --> to get a f_x, f_y, f_t
+* take the derivative in x direction in image 1 and image 2 ---> then calculate the difference
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/f_xDerivativeMask.png)
+
+* take the derivative in y direction in image 1 and image 2 ---> then calculate the difference
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/f_yDerivativeMask.png)
+
+* * take the derivative in time in image 1 and image 2 ---> then calculate the difference
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/f_tDerivativeMask.png) 
