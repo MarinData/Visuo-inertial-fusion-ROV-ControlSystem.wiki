@@ -20,4 +20,10 @@ Dividing everything by dt gives:
 Gives the equation of straight line when dividing everything by f_Y and reorder  
 v = -(f_x/f_y)*u -(f_t/f_y)
 
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/opticalFlowGraph.png)
+
+From the graph   
+* d = normal flow --> d = f_t/(sqrt(f_x^2 +f_y^2))
+* p = parallel flow
+
 
