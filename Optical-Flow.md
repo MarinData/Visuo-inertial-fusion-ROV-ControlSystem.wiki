@@ -30,3 +30,7 @@ From the graph
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/brightness%26smothnes.png)
 
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/brightnes_smothnes_eq_zero.png)
+
+Then we have the la'placian
+
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/laplacian.png)
