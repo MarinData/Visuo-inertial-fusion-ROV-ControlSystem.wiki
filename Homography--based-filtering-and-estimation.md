@@ -16,3 +16,11 @@ We allready have information from other sensors:
 * Angular velocity can be read from gyroscope in the IMU
 *  DVL and pressure sensor data can gives us the height above ground
 *
+
+### Workflow in python
+
+- Call "goodFeaturesToTrack" to find initial features(the chekerboard)
+- Call "calcOpticalFlowPyrLK" to track the movement of feature points
+- Call "findHomography" to find how the points in image A moved to image B
+- Call "perspectiveTransform" to move points based on the homography
+- Call "solvePnPRansac" to find the rotation matrix and translation vector
