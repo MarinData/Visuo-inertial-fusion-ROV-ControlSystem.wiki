@@ -17,7 +17,13 @@ Minimizing the errors
 
 Solving    
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/solvingLeassquere1.png)    
-The f_x is multiplied in the parenthesis and rearranged    
+The f_x and f_y respectivly is multiplied in the parenthesis and rearranged    
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/solvingLeassquere2.png)
+It can be written as     
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/ExpresioSolveLeastsquere.png)
+The left hans side of expression is now a 2x2 matrix, and we cna invert it to get U and V alone. 
+Then inversion:   
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/2by2InversionLeassquere.png)
+
 
 ###
