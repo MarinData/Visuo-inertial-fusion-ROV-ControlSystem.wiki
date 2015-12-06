@@ -17,4 +17,7 @@ Dividing everything by dt gives:
 
 (f_x)u + (f_y)v + f_t = 0 
 
+Gives the equation of straight line when dividing everything by f_Y and reorder  
 v = -(f_x/f_y)*u -(f_t/f_y)
+
+
