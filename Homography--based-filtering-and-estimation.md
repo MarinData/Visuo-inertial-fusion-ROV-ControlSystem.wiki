@@ -17,7 +17,7 @@ We allready have information from other sensors:
 *  DVL and pressure sensor data can gives us the height above ground
 *
 
-### Workflow in python
+### Workflow in python using OpenCv library
 
 - Call "goodFeaturesToTrack" to find initial features(the chekerboard)
 - Call "calcOpticalFlowPyrLK" to track the movement of feature points
