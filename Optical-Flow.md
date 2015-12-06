@@ -37,11 +37,19 @@ Then we have the la'placian
 
 
 ### Derivative masks(Roberts) --> to get a f_x, f_y, f_t
-* take the derivative in x direction in image 1 and image 2 ---> add the responses to calculate the difference
+* take the derivative in x direction in image 1 and image 2 ---> add the responses to calculate the difference    
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/f_xDerivativeMask.png)
 
-* take the derivative in y direction in image 1 and image 2 ---> add the responses to calculate the difference
+* take the derivative in y direction in image 1 and image 2 ---> add the responses to calculate the difference    
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/f_yDerivativeMask.png)
 
-* take the derivative in time in image 1 and image 2 ---> add the responses to calculate the difference
+* take the derivative in time in image 1 and image 2 ---> add the responses to calculate the difference     
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/f_tDerivativeMask.png) 
+
+### Laplacian mask --> to get a f_x, f_y, f_t
+
+* take the average of the 4 neighbors --> neighbor*(1/4)
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/laPlacianMask.png)
+* Add the responses
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/laplacianResponse.png)
+
