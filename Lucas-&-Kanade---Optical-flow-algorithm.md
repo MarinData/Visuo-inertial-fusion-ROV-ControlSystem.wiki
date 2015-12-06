@@ -10,10 +10,14 @@ Can be written as
 sinse A is 2x9 matrix, we can't take the inverse to get u. But we can use the psudoinverse to be able to get u alone on the left hand side.   
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/PseudoInverse.png)
 
-### Least squers fit
+### Least squares fit
 
+Minimizing the errors    
 ![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/leasSqueresFit.png)
 
-
+Solving
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/solvingLeassquere1.png)    
+Then 
+![](https://github.com/MarinData/Visuo-inertial-fusion-ROV-ControlSystem/blob/master/wiki_images/solvingLeassquere2.png)
 
 ###
